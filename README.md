@@ -6,6 +6,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -30,6 +31,17 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [0sum-of-subarray-ranges](https://github.com/maliumesh1/GFG-UM/tree/main/0sum-of-subarray-ranges/) | Medium |
 
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [bridge-and-torch](https://github.com/maliumesh1/GFG-UM/tree/main/bridge-and-torch/) | Medium |
+
+## Program Bridge Torch Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [bridge-and-torch](https://github.com/maliumesh1/GFG-UM/tree/main/bridge-and-torch/) | Medium |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
