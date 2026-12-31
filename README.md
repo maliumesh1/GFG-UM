@@ -7,6 +7,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -41,7 +42,28 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [bridge-and-torch](https://github.com/maliumesh1/GFG-UM/tree/main/bridge-and-torch/) | Medium |
 
+## permutation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [initial-arrangement-of-cards](https://github.com/maliumesh1/GFG-UM/tree/main/initial-arrangement-of-cards/) | Medium |
+
+## Combinatorial
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [initial-arrangement-of-cards](https://github.com/maliumesh1/GFG-UM/tree/main/initial-arrangement-of-cards/) | Medium |
+
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [initial-arrangement-of-cards](https://github.com/maliumesh1/GFG-UM/tree/main/initial-arrangement-of-cards/) | Medium |
+
+## Card Rotation 1
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [initial-arrangement-of-cards](https://github.com/maliumesh1/GFG-UM/tree/main/initial-arrangement-of-cards/) | Medium |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
