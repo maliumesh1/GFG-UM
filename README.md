@@ -9,6 +9,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -37,6 +38,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [bridge-and-torch](https://github.com/maliumesh1/GFG-UM/tree/main/bridge-and-torch/) | Medium |
+| [split-into-sorted-subsequences](https://github.com/maliumesh1/GFG-UM/tree/main/split-into-sorted-subsequences/) | Medium |
 
 ## Program Bridge Torch Problem
 | Problem Name | Difficulty |
@@ -63,9 +65,33 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [initial-arrangement-of-cards](https://github.com/maliumesh1/GFG-UM/tree/main/initial-arrangement-of-cards/) | Medium |
 
+## Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [split-into-sorted-subsequences](https://github.com/maliumesh1/GFG-UM/tree/main/split-into-sorted-subsequences/) | Medium |
+
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [split-into-sorted-subsequences](https://github.com/maliumesh1/GFG-UM/tree/main/split-into-sorted-subsequences/) | Medium |
+
 <!---GeeksForGeeks Tags End-->
 
 
 
 
 
+
+
+<hr>
+
+
+<!---GeeksForGeeks Companies Start-->
+# GeeksForGeeks Companies
+
+## Google
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [split-into-sorted-subsequences](https://github.com/maliumesh1/GFG-UM/tree/main/split-into-sorted-subsequences/) | Medium |
+
+<!---GeeksForGeeks Companies End-->
