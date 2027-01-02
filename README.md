@@ -10,6 +10,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -28,6 +29,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0sum-of-subarray-ranges](https://github.com/maliumesh1/GFG-UM/tree/main/0sum-of-subarray-ranges/) | Medium |
+| [subarrays-with-max-in-range](https://github.com/maliumesh1/GFG-UM/tree/main/subarrays-with-max-in-range/) | Medium |
 
 ## Sum Of Subarray Ranges 1
 | Problem Name | Difficulty |
@@ -75,7 +77,18 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [split-into-sorted-subsequences](https://github.com/maliumesh1/GFG-UM/tree/main/split-into-sorted-subsequences/) | Medium |
 
+## sliding-window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [subarrays-with-max-in-range](https://github.com/maliumesh1/GFG-UM/tree/main/subarrays-with-max-in-range/) | Medium |
+
+## two-pointer-algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [subarrays-with-max-in-range](https://github.com/maliumesh1/GFG-UM/tree/main/subarrays-with-max-in-range/) | Medium |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
